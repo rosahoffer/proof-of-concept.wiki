@@ -140,11 +140,23 @@ Voor het integreren heb ik de blog-pagina gecommit en gepusht naar GitHub. Vervo
 ### Testen
 ***
 
-Voor de testfase doe ik verschillende soorten testen. Om bijvoorbeeld te kijken hoe snel mijn blog-pagina laadt, en om ervoor te zorgen dat iedereen mijn pagina kan lezen.
+Voor de testfase doe ik verschillende soorten testen. Om bijvoorbeeld te kijken hoe snel mijn blog-pagina laadt, en om ervoor te zorgen dat iedereen mijn pagina kan lezen. Dit doe ik met Lighthouse.
 
 **Performance Test**
 
+Uit te lighthouse-test kwam een score uit van 97. Dit is erg goed. Echter kreeg ik nog wel een paar tips om de score te verbeteren.
+
+* _Eerste reactietijd van server verkorten._
+* _Verwijder bronnen die de weergave blokkeren._
+
+
 <img width="700" src="https://github.com/rosahoffer/proof-of-concept/assets/112861375/f21a1d6d-82f6-4edd-b8d1-a9eeb2054f1e">
 
+**Toegankelijkheid Test**
 
+Uit te lighthouse-test kwam een score uit van 86. Dit kan verbeterd worden. Zo als je kan zien heb ik een aantal  tips gekregen om de score te verbeteren.
 
+* _Knoppen hebben geen toegankelijke naam._
+* _Kopelementen worden niet weergegeven in aflopende volgorde._
+
+<img width="700" src="https://github.com/rosahoffer/proof-of-concept/assets/112861375/6aabd2ec-eb5c-4f6e-96b5-206c7b9cdab5">
