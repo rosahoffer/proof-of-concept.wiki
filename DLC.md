@@ -49,7 +49,7 @@ Voor de bouwfase ben ik begonnen met HTML en CSS. Hier heb ik binnen no-time een
 
 <details>
 <summary><b>Stappenplan Autocomplete<b></summary>
-  <img width="500" src="https://github.com/rosahoffer/proof-of-concept/assets/112861375/e630b59f-eea8-4454-97d0-3c2b16f83374">
+  <img width="800" src="https://github.com/rosahoffer/proof-of-concept/assets/112861375/e630b59f-eea8-4454-97d0-3c2b16f83374">
 </details>
 
 
