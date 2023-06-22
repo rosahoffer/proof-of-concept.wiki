@@ -144,7 +144,7 @@ Voor de testfase doe ik verschillende soorten testen. Om bijvoorbeeld te kijken 
 
 **Performance Test**
 
-<img width="800" src="https://github.com/rosahoffer/proof-of-concept/assets/112861375/f21a1d6d-82f6-4edd-b8d1-a9eeb2054f1e">
+<img width="700" src="https://github.com/rosahoffer/proof-of-concept/assets/112861375/f21a1d6d-82f6-4edd-b8d1-a9eeb2054f1e">
 
 
 
