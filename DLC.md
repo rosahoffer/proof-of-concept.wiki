@@ -15,3 +15,41 @@ Tijdens de briefing met Declan en Victor was er al een design ontworpen voor de 
 _Ben je benieuwd naar het aangeleverde Figma bestand? Klik dan [hier](https://www.figma.com/file/rSaAfn3gDqHdOC1FeDDMIL/Blogposts-page?type=design&t=lfXwSAytEPnuDwlP-1)!_
 
 ![image](https://github.com/rosahoffer/proof-of-concept/assets/112861375/c6b9e875-9ad1-42f8-a0d2-9386a47fe8e0)
+
+### Bouwen
+***
+
+Voor ik begon met het bouwen van de blog-pagina ben ik onderzoek gaan doen naar GraphQL. De opdrachtgever werkte namelijk met GraphQL en geen REST API. Dit kostte mij eventjes tijd om mij hierin te gaan verdiepen. Door te spelen met de aangeleverde playground "[Apollo](https://www.apollographql.com/)" heb ik na een paar uur door het lezen van de aangeleverde docs de data kunnen ophalen. De data die ik heb opgehaald heb ik geschreven met query, dat ziet er als volgt uit:
+
+```js
+
+query BlogPostSearch($pattern: String!, $authorId: [ItemId], $orderBy: [BlogPostModelOrderBy]) {
+      allBlogPosts(filter: {
+        title: { matches: { pattern: $pattern } },
+        authors: { eq: $authorId }
+      }, orderBy: $orderBy) {
+        title
+        slug
+        publishDate
+        authors {
+          id
+          name
+          image {
+            width
+            height
+            filename
+          }
+        }
+      }
+    }
+    `
+```
+
+Voor de bouwfase ben ik begonnen met HTML en CSS. Hier heb ik binnen no-time een responsive blog-page live gezet. Daarna ben ik gaan kijken wat mij het leukste leek om te maken uit de lijst van de gewenste taken uit de briefing. Dit was de "Autocomplete op title". Zoals altijd kijk ik eerst zelf of het me lukt door onderzoek te doen. Helaas kreeg ik dit niet voor elkaar. Ik ben hulp gaan vragen bij Koop om een stappenplan te maken voor het bouwen van een autocomplete. Dit hebben we samen uitgetekend op het whiteboard.
+
+<details>
+<summary><b>Stappenplan Autocomplete<b></summary>
+  <img width="500" src="https://github.com/rosahoffer/proof-of-concept/assets/112861375/e630b59f-eea8-4454-97d0-3c2b16f83374">
+</details>
+
+
