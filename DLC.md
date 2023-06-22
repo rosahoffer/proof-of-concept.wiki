@@ -132,4 +132,8 @@ if (input) {
 }
 ```
 
+### Integreren
+***
+
+Voor het integreren heb ik de blog-pagina gecommit en gepusht naar GitHub. Vervolgens ben ik naar het hosting partij [Cyclic.sh](https://www.cyclic.sh/) gegaan om hier mijn repository te connecten om de blog-pagina live te publiceren. Hierna heb ik de gekregen url geopend in de browser en gecheckt of alles werkt. Daarna heb ik deze url geplakt in mijn repository op GitHub.
 
