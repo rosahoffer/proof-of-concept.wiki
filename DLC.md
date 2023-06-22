@@ -137,3 +137,12 @@ if (input) {
 
 Voor het integreren heb ik de blog-pagina gecommit en gepusht naar GitHub. Vervolgens ben ik naar het hosting partij [Cyclic.sh](https://www.cyclic.sh/) gegaan om hier mijn repository te connecten om de blog-pagina live te publiceren. Hierna heb ik de gekregen url geopend in de browser en gecheckt of alles werkt. Daarna heb ik deze url geplakt in mijn repository op GitHub.
 
+### Testen
+***
+
+Voor de testfase doe ik verschillende soorten testen. Om bijvoorbeeld te kijken hoe snel mijn blog-pagina laadt, en om ervoor te zorgen dat iedereen mijn pagina kan lezen.
+
+**Performance Test**
+
+<img width="500" src="performance-voorhoede](https://github.com/rosahoffer/proof-of-concept/assets/112861375/6c5cde7c-a948-47ca-9711-a7cb63831f68">
+
