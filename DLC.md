@@ -4,7 +4,7 @@ In de analyse fase hebben we in de intro van deze opdracht de leertaak en planni
 
 * [Check hier de debriefing](https://oval-ice-1bd.notion.site/Debriefing-Voorhoede-4f125bf228444bd682c5ce2bdd522928?pvs=4)
 
-Na het schrijven van de debriefing ben ik naar Krijn gegaan om hulp te vragen, omdat ik niet zo goed wist waar ik moest beginnen. Krijn heeft mij hier erg mee geholpen. Zo hebben we stap voor stap gekeken wat ik moet doen en hoe ik dat moet doen. 
+Na het schrijven van de debriefing ben ik naar Krijn gegaan om hulp te vragen, omdat ik niet zo goed wist waar ik moest beginnen. Krijn heeft mij hier erg mee geholpen. Zo hebben we stap voor stap gekeken wat ik moest doen en hoe ik dat moest doen. 
 
 ## Ontwerpen
 
