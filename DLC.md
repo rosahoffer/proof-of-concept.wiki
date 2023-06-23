@@ -1,11 +1,13 @@
 ## Analyseren
 
 **Intro**
+
 In de analyse fase hebben we in de intro van deze opdracht de leertaak en planning voor de aankomende 3 weken doorgenomen. Hierna heb ik een opdrachtgever gekregen, genaamd: [De Voorhoede](https://www.voorhoede.nl/nl/). Ik ben 's middags naar hun locatie geweest op elkaar te ontmoeten en de opdracht door te spreken. Hiervoor heb ik een debriefing geschreven voor de opdrachtgever om te laten zien dat ik de opdracht heb begrepen.
 
 * [Check hier de debriefing](https://oval-ice-1bd.notion.site/Debriefing-Voorhoede-4f125bf228444bd682c5ce2bdd522928?pvs=4)
 
 **Hulp vragen bij Krijn**
+
 Na het schrijven van de debriefing ben ik naar Krijn gegaan om hulp te vragen, omdat ik niet zo goed wist waar ik moest beginnen. Krijn heeft mij hier erg mee geholpen. Zo hebben we stap voor stap gekeken wat ik moest doen en hoe ik dat moest doen. Hij vertelde dat ik als eerste kon beginnen met HTML en CSS, omdat dat mijn sterke punt is. Ik moest mij geen druk maken om het JavaScript gedeelte en lekker beginnen met een semantische HTML en goede volgorde van CSS. Hierdoor had ik binnen no-time een live responsive website staan. Hierdoor had ik genoeg tijd om mij bezig te houden met het gedeelte wat ik moeilijk vond. Door deze tijds-indeling van Krijn heb ik mijn opdracht goed kunnen uitvoeren en erg blij met het eindresultaat. Als ik voor de volgende keer weer zoiets tegenkom, pak ik het op deze manier aan!
 
 ## Ontwerpen
